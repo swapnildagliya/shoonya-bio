@@ -634,9 +634,14 @@
         on(tr.li, 'pointerenter', function (e) { if (e.pointerType !== 'mouse') return; clearTimeout(tr.timer); tr.timer = setTimeout(guard(function () { if (!mqPhone.matches) setOpen(tr, true); }), 60); });
         on(tr.li, 'pointerleave', function (e) { if (e.pointerType !== 'mouse') return; clearTimeout(tr.timer); tr.timer = setTimeout(guard(function () { if (!tr.pinned) setOpen(tr, false); }), 180); });
       }
-      on(tr.li, 'focusout', function (e) { if (!e.relatedTarget || !tr.li.contains(e.relatedTarget)) { if (e.relatedTarget) setOpen(tr, false); } });
+      // Safari does not focus a clicked link: focus jumps to the page header on mousedown. Without this press flag the
+      // dropdown closed before the click landed, so the first click on a class did nothing (owner, 29 Nov).
+      on(tr.li, 'pointerdown', function () { tr.pressing = true; });
+      on(tr.li, 'focusout', function (e) { if (tr.pressing) return; if (!e.relatedTarget || !tr.li.contains(e.relatedTarget)) { if (e.relatedTarget) setOpen(tr, false); } });
     });
     on(doc, 'pointerdown', function (e) { ui.triggers.forEach(function (tr) { if (!tr.li.contains(e.target)) setOpen(tr, false); }); });
+    function released() { setTimeout(guard(function () { ui.triggers.forEach(function (tr) { tr.pressing = false; }); }), 0); }
+    on(doc, 'pointerup', released); on(doc, 'pointercancel', released);
     on(doc, 'keydown', function (e) {
       if (e.key !== 'Escape') return;
       if (panelOpen()) { e.preventDefault(); var oa = activeView && openAcc(activeView); if (oa) { setAcc(oa, false, activeView); oa.btn.focus(); } else if (activeView) closeView(true); else closePanel(true); return; }
