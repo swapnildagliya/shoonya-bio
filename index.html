@@ -1027,6 +1027,9 @@ const EVENTS = [
       eyebrow: 'Movement without borders · Gent · 2026',
       routesLabel: 'Start here · September 2026',
       routes: {
+        registerSpringPri: { label:'Start here · Spring 2027', eyebrow:'Register', title:'Weekly classes · Spring 2027', meta:'Current students now · everyone from 7 Dec' },
+        registerSpring:    { label:'Start here · Spring 2027', eyebrow:'Register', title:'Weekly classes · Spring 2027', meta:'Open for everyone · classes from 15 Feb' },
+        finderSpring:      { eyebrow:'Find your class', title:'Spring 2027 timetable', meta:'All styles, by day and level' },
         gift:      { label:'Gift idea', eyebrow:'Gift voucher', title:'Give dance as a gift', meta:'From €25 · valid for 12 months' },
         register:  { eyebrow:'Register',        title:'Weekly classes · Sep 2026', meta:'Pick your class and level' },
         finder:    { eyebrow:'Find your class', title:'September schedule',        meta:'All styles, by day and level' },
@@ -1047,6 +1050,9 @@ const EVENTS = [
       eyebrow: 'Beweging zonder grenzen · Gent · 2026',
       routesLabel: 'Begin hier · september 2026',
       routes: {
+        registerSpringPri: { label:'Begin hier · voorjaar 2027', eyebrow:'Schrijf je in', title:'Weeklessen · voorjaar 2027', meta:'Huidige leerlingen nu · iedereen vanaf 7 dec' },
+        registerSpring:    { label:'Begin hier · voorjaar 2027', eyebrow:'Schrijf je in', title:'Weeklessen · voorjaar 2027', meta:'Open voor iedereen · lessen vanaf 15 feb' },
+        finderSpring:      { eyebrow:'Vind je les', title:'Rooster voorjaar 2027', meta:'Alle stijlen, per dag en niveau' },
         gift:      { label:'Cadeautip', eyebrow:'Cadeaubon', title:'Geef dans cadeau', meta:'Vanaf €25 · 12 maanden geldig' },
         register:  { eyebrow:'Schrijf je in',   title:'Weeklessen · sep 2026', meta:'Kies je les en niveau' },
         finder:    { eyebrow:'Vind je les',     title:'Septemberrooster',      meta:'Alle stijlen, per dag en niveau' },
@@ -1169,6 +1175,13 @@ const EVENTS = [
   // days left on the strip's own clock. A tile whose date has passed drops itself;
   // the strip disappears when nothing is left, whichever comes first.
   const ROUTE_DEFS = [
+    // Spring 2027 registration (/event-launch 30 Nov 2026). Priority tile until 6 Dec, open-for-everyone tile from 7 Dec; both close with registration (semester-config 2027-03-08).
+    { key:'registerSpringPri', primary:true, from:'2026-11-30', until:'2026-12-06',
+      url:'https://portal.shoonyadance.com/register?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=register' },
+    { key:'registerSpring', primary:true, from:'2026-12-07', until:'2027-03-08',
+      url:'https://portal.shoonyadance.com/register?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=register' },
+    { key:'finderSpring', from:'2026-11-30', until:'2027-03-08',
+      url:'https://schedule.shoonyadance.com/schedule-spring-2027/?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=classfinder' },
     // Gift vouchers (14 Nov 2026, owner "Yes, add it"): live in the app since 6 Nov; one tile until New Year.
     { key:'gift', primary:true, from:'2026-11-14', until:'2026-12-31',
       url:'https://portal.shoonyadance.com/gift?utm_source=bio&utm_medium=bio&utm_campaign=gift-vouchers-2026&utm_content=gift' },
