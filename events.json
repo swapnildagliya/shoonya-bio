@@ -216,6 +216,21 @@
       "cta": "Save the date"
     },
     {
+      "id": "lindy-hop-bootcamp-feb-2027",
+      "title": "Lindy Hop Bootcamp",
+      "start_time": "2027-02-05T18:30:00+01:00",
+      "end_time": "2027-02-05T21:30:00+01:00",
+      "start_known": true,
+      "end_known": true,
+      "multi_day": false,
+      "description": "With Ann-Sofie & Sep (Upside Down). No partner needed.",
+      "date_label": "18:30–21:30 · one-night bootcamp",
+      "image": "https://workshops.shoonyadance.com/assets/lindy-hop/ann-sofie.jpg",
+      "url": "https://workshops.shoonyadance.com/lindy-hop-bootcamp/",
+      "price": "€40",
+      "cta": "Reserve a spot"
+    },
+    {
       "id": "bachata-solo-spring",
       "title": "Bachata Solo Style",
       "start_time": "2027-02-18T00:00:00+01:00",
