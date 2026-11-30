@@ -231,6 +231,20 @@
       "cta": "Reserve a spot"
     },
     {
+      "id": "argentine-tango-milonga-feb-2027",
+      "title": "Argentine Tango: Práctica & Milonga",
+      "start_time": "2027-02-14T15:30:00+01:00",
+      "end_time": "2027-02-14T22:00:00+01:00",
+      "start_known": true,
+      "end_known": true,
+      "multi_day": false,
+      "description": "Intro class, práctica and milonga with Gisela & Sergio. No partner needed.",
+      "date_label": "15:30–22:00 · intro series covers 14 Feb + 14 Mar",
+      "image": "https://images.squarespace-cdn.com/content/v1/643161d3f0077c58bb466e03/33dc24f9-c24c-46e6-994a-b616bb2e7fcf/Sergio+%26+Gisela+Corregida.jpg",
+      "url": "https://tickets.shoonyadance.com/entry/argentine-q6ws",
+      "cta": "Tickets"
+    },
+    {
       "id": "bachata-solo-spring",
       "title": "Bachata Solo Style",
       "start_time": "2027-02-18T00:00:00+01:00",
@@ -304,6 +318,20 @@
       "url": "https://portal.shoonyadance.com/register/workshop/belly-dance-veil-travelling-movements-techniques",
       "price": "€35",
       "cta": "Reserve a spot"
+    },
+    {
+      "id": "argentine-tango-milonga-mar-2027",
+      "title": "Argentine Tango: Práctica & Milonga",
+      "start_time": "2027-03-14T15:30:00+01:00",
+      "end_time": "2027-03-14T22:00:00+01:00",
+      "start_known": true,
+      "end_known": true,
+      "multi_day": false,
+      "description": "Intro class, práctica and milonga with Gisela & Sergio. No partner needed.",
+      "date_label": "15:30–22:00 · práctica 16:45 · milonga 18:00",
+      "image": "https://images.squarespace-cdn.com/content/v1/643161d3f0077c58bb466e03/33dc24f9-c24c-46e6-994a-b616bb2e7fcf/Sergio+%26+Gisela+Corregida.jpg",
+      "url": "https://tickets.shoonyadance.com/entry/argentine-ykym",
+      "cta": "Tickets"
     },
     {
       "id": "sevillanas-rumba-social-march-2027",
