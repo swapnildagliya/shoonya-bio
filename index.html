@@ -1175,11 +1175,11 @@ const EVENTS = [
   // days left on the strip's own clock. A tile whose date has passed drops itself;
   // the strip disappears when nothing is left, whichever comes first.
   const ROUTE_DEFS = [
-    // Spring 2027 registration (/event-launch 30 Nov 2026). Priority tile until 6 Dec, open-for-everyone tile from 7 Dec; both close with registration (semester-config 2027-03-08).
-    { key:'registerSpringPri', primary:true, from:'2026-11-30', until:'2026-12-06',
-      url:'https://portal.shoonyadance.com/register?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=register' },
-    { key:'registerSpring', primary:true, from:'2026-12-07', until:'2027-03-08',
-      url:'https://portal.shoonyadance.com/register?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=register' },
+    // Spring 2027 registration (/event-launch 30 Nov 2026). Priority tile until Mon 7 Dec 09:00, open-for-everyone tile from Mon 7 Dec 09:00 (fromAt/untilAt, Swapnil 30 Nov); register link = www (Swapnil 30 Nov); both close with registration (semester-config 2027-03-08).
+    { key:'registerSpringPri', primary:true, from:'2026-11-30', until:'2026-12-07', untilAt:'2026-12-07T09:00:00+01:00',
+      url:'https://www.shoonyadance.com/register?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=register' },
+    { key:'registerSpring', primary:true, from:'2026-12-07', fromAt:'2026-12-07T09:00:00+01:00', until:'2027-03-08',
+      url:'https://www.shoonyadance.com/register?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=register' },
     { key:'finderSpring', from:'2026-11-30', until:'2027-03-08',
       url:'https://schedule.shoonyadance.com/schedule-spring-2027/?utm_source=bio&utm_medium=bio&utm_campaign=spring2027-classes&utm_content=classfinder' },
     // Gift vouchers (14 Nov 2026, owner "Yes, add it"): live in the app since 6 Nov; one tile until New Year.
@@ -1201,7 +1201,7 @@ const EVENTS = [
     const now = todayLocal();
     const on = now >= parseISO(ROUTES_WINDOW.from) && now <= parseISO(ROUTES_WINDOW.to);
     if (!on){ $r.innerHTML = ''; return; }
-    const live = ROUTE_DEFS.filter(function(d){ return (!d.from || now >= parseISO(d.from)) && (!d.until || now <= parseISO(d.until)); });
+    const live = ROUTE_DEFS.filter(function(d){ var t = Date.now(); return (!d.from || now >= parseISO(d.from)) && (!d.until || now <= parseISO(d.until)) && (!d.fromAt || t >= new Date(d.fromAt).getTime()) && (!d.untilAt || t < new Date(d.untilAt).getTime()); });
     if (!live.length){ $r.innerHTML = ''; return; }
     const copy = tr().routes;
     $r.innerHTML =
