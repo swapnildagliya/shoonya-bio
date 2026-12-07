@@ -51,7 +51,9 @@
   function pick(list) {
     var live = (list || []).filter(function (m) {
       return m && m.approved === true && m.text &&
-        (!m.from || m.from <= today) && (!m.until || today <= m.until);
+        (!m.from || m.from <= today) && (!m.until || today <= m.until) &&
+        (!m.from_at || Date.now() >= Date.parse(m.from_at)) &&
+        (!m.until_at || Date.now() < Date.parse(m.until_at));
     });
     live.sort(function (a, b) { return (a.priority || 9) - (b.priority || 9); });
     return live[0] || null;

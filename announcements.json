@@ -31,12 +31,13 @@
         "en": "https://www.shoonyadance.com/register"
       },
       "source": "Event Submission/config/semester-config.json (spring 2027 registration: current_students_open 2026-11-30T09:00+01:00, general_open 2026-12-07T09:00+01:00, register_page). Text approved by Swapnil in chat, 15 Nov 2026.",
-      "approved": true
+      "approved": true,
+      "until_at": "2026-12-07T09:00:00+01:00"
     },
     {
       "id": "weekly-registration-spring-2027-open",
       "priority": 1,
-      "from": "2026-12-08",
+      "from": "2026-12-07",
       "until": "2027-03-08",
       "text": {
         "nl": "Inschrijven voor het voorjaar 2027 is open · Schrijf je in →",
@@ -47,7 +48,8 @@
         "en": "https://www.shoonyadance.com/register"
       },
       "source": "Event Submission/config/semester-config.json (spring 2027 registration: general_open 2026-12-07T09:00+01:00, closes 2027-03-08). Text approved by Swapnil in chat, 15 Nov 2026 (switch-on given the same evening).",
-      "approved": true
+      "approved": true,
+      "from_at": "2026-12-07T09:00:00+01:00"
     }
   ],
   "abc": [],
