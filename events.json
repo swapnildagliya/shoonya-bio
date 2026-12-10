@@ -283,6 +283,20 @@
       "cta": "Reserve a spot"
     },
     {
+      "id": "sangam-mar",
+      "title": "Sangam",
+      "start_time": "2027-03-13T19:30:00+01:00",
+      "end_time": "2027-03-13T23:59:59+01:00",
+      "start_known": true,
+      "end_known": false,
+      "multi_day": false,
+      "description": "A village without water, and a child who belongs to no one. An Indian dance production.",
+      "date_label": "ABC stage production",
+      "image": "https://links.shoonyadance.com/images/sangam.jpg",
+      "url": "https://performances.shoonyadance.com/sangam/",
+      "cta": "Tickets"
+    },
+    {
       "id": "belly-dance-veil",
       "title": "Belly Dance Veil & Travelling Movements",
       "start_time": "2027-03-14T15:00:00+01:00",
