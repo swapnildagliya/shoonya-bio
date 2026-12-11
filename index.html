@@ -372,22 +372,7 @@ const GROUPS = {
 };
 
 const EVENTS = [
-  /* Sevillanas March 2027 — local launch preparation, 22 October 2026.
-     Hand-added outside AUTO blocks. Website pages and bookings verified live.
-     Workshop has two separate mornings; no continuous TV clock span. */
-  {
-    id:'sevillanas-refresh-march-2027', audience:'shoonya',
-    title:'Sevillanas Refresh · La Liz',
-    eyebrow:'Workshop · beide ochtenden 10:00–12:00',
-    date:'2027-03-13', endDate:'2027-03-14',
-    dateLabel:'13–14 mrt 2027 · 10:00–12:00 per dag',
-    subtitle:'Refresh coplas 1–4, for dancers who have learned Sevillanas before.',
-    location:'Shoonya · Stapelplein 41, Gent',
-    image:'images/sevillanas-refresh-march-2027.jpg',
-    url:'https://www.shoonyadance.com/calendar/sevillanas-refresh-march-2027',
-    cta:'Info & inschrijven',
-    images:["https://tv.shoonyadance.com/assets/la-liz-photo.jpg"],
-  },
+  /* Sevillanas Refresh card moved to workshops.json (WORKSHOPS-AUTO), 11 Dec 2026. */
   {
     id:'sevillanas-rumba-social-march-2027', audience:'shoonya',
     title:'Sevillanas & Rumba · Social Night',
@@ -881,7 +866,7 @@ const EVENTS = [
   },
   /* SOCIALS-SB-AUTO:END */
   /* WORKSHOPS-AUTO:START */
-  // 15 workshop card(s) auto-generated from projects/shoonya/workshop/workshops.json — DO NOT hand-edit between the markers.
+  // 16 workshop card(s) auto-generated from projects/shoonya/workshop/workshops.json — DO NOT hand-edit between the markers.
   {
     id:'benenwerk', audience:'swapnil',
     pinnedFor:['swapnil'],
@@ -1042,6 +1027,18 @@ const EVENTS = [
     image:'images/nathalie-veil.jpg',
     price:'€35',
     url:'https://portal.shoonyadance.com/register/workshop/belly-dance-veil-travelling-movements-techniques',
+    cta:'Reserve a spot',
+  },
+  {
+    id:'sevillanas-refresh-march-2027', audience:'shoonya',
+    title:'Sevillanas Refresh', eyebrow:'13 – 14 Mar 2027 · from €30',
+    subtitle:'A two-day refresher for dancers who have learned Sevillanas before.',
+    date:'2027-03-13', endDate:'2027-03-14',
+    dateLabel:'Sat & Sun 10:00–12:00 · with La Liz',
+    image:'images/sevillanas-refresh-march-2027.jpg',
+    images:['https://tv.shoonyadance.com/assets/la-liz-photo.jpg'],
+    price:'from €30',
+    url:'https://workshops.shoonyadance.com/sevillanas-refresh/',
     cta:'Reserve a spot',
   },
   {

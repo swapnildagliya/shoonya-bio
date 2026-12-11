@@ -254,18 +254,18 @@
     },
     {
       "id": "sevillanas-refresh-march-2027",
-      "title": "Sevillanas Refresh · La Liz",
+      "title": "Sevillanas Refresh",
       "start_time": "2027-03-13T00:00:00+01:00",
       "end_time": "2027-03-14T23:59:59+01:00",
       "start_known": false,
       "end_known": false,
       "multi_day": true,
-      "description": "Refresh coplas 1–4, for dancers who have learned Sevillanas before.",
-      "date_label": "13–14 mrt 2027 · 10:00–12:00 per dag",
-      "location": "Shoonya · Stapelplein 41, Gent",
+      "description": "A two-day refresher for dancers who have learned Sevillanas before.",
+      "date_label": "Sat & Sun 10:00–12:00 · with La Liz",
       "image": "https://tv.shoonyadance.com/assets/la-liz-photo.jpg",
-      "url": "https://www.shoonyadance.com/calendar/sevillanas-refresh-march-2027",
-      "cta": "Info & inschrijven"
+      "url": "https://workshops.shoonyadance.com/sevillanas-refresh/",
+      "price": "from €30",
+      "cta": "Reserve a spot"
     },
     {
       "id": "saaidi-variations",
