@@ -253,6 +253,21 @@
       "cta": "Programme & tickets"
     },
     {
+      "id": "tabamm-wooden-impact-2027",
+      "title": "Ta-Bamm!!! · Wooden Impact",
+      "start_time": "2027-03-06T20:00:00+01:00",
+      "end_time": "2027-03-06T21:10:00+01:00",
+      "start_known": true,
+      "end_known": true,
+      "multi_day": false,
+      "description": "Tap and marimba by Daniel Borak and Manuel Leuenberger, Theater Scala.",
+      "date_label": "Sat 6 Mar 2027 · 20:00",
+      "location": "Theater Scala, Gent",
+      "image": "https://links.shoonyadance.com/images/tabamm-wooden-impact.jpg",
+      "url": "https://www.minard.be/agenda/wooden-impact-6ftb",
+      "cta": "Tickets"
+    },
+    {
       "id": "sevillanas-refresh-march-2027",
       "title": "Sevillanas Refresh",
       "start_time": "2027-03-13T00:00:00+01:00",
