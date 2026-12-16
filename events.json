@@ -36,21 +36,6 @@
       "cta": "More info"
     },
     {
-      "id": "bachata-choreo-minireeks",
-      "title": "Bachata Choreo Minireeks",
-      "start_time": "2026-11-10T00:00:00+01:00",
-      "end_time": "2026-12-15T23:59:59+01:00",
-      "start_known": false,
-      "end_known": false,
-      "multi_day": true,
-      "description": "Six sessions of bachata choreography with Alex Papaianopol & Lenka Badriyah.",
-      "date_label": "Tuesdays 21:00 · with Alex & Lenka",
-      "image": "https://links.shoonyadance.com/images/bachata-choreo-alex-lenka.jpg",
-      "url": "https://workshops.shoonyadance.com/bachata-choreo-minireeks/",
-      "price": "€75",
-      "cta": "Reserve a spot"
-    },
-    {
       "id": "flamenco-technique",
       "title": "Flamenco Technique",
       "start_time": "2026-12-19T00:00:00+01:00",
