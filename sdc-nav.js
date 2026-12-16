@@ -1168,3 +1168,429 @@
   var timer;new MutationObserver(function(){clearTimeout(timer);timer=setTimeout(apply,150);}).observe(document.body,{childList:true,subtree:true});
   new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
+
+/* Spring 2027 entry guidance for Squarespace pages. Keep the editor, prices, links and other semesters intact. */
+(function () {
+  'use strict';
+  if (window.top !== window || Date.now() >= Date.parse('2027-06-13T00:00:00+02:00')) return;
+  const path = location.pathname.replace(/^\/(?:nl\/|en\/)?|\/$/g, '');
+  const classes = {
+  "afrikaanse-congolese-dans-gent": {
+    "ids": [
+      "2d7b9d0d-15f9-4d69-beba-fbdce8b0379c",
+      "b95fc6fb-c28e-4eb1-a057-0d5199870110"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "argentijnse-tango-danslessen-gent": {
+    "ids": [
+      "ff134fbb-6ea7-4518-9907-a4ccb4d0c923",
+      "1b58d33f-2e66-4442-993a-840a9ef89b43"
+    ],
+    "cards": {
+      "ff134fbb-6ea7-4518-9907-a4ccb4d0c923": "<span data-wg-notranslate><span class=\"ca-en\">At least six months of Argentine tango. Register with your partner.</span><span class=\"ca-nl\">Minstens zes maanden Argentijnse tango. Schrijf je samen met je partner in.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "bachata-dance-classes-in-ghent": {
+    "ids": [
+      "d0e7143b-3378-4806-b24c-43ef7134d56f",
+      "ff4db6b1-dd3d-476d-9fae-ca7c61a21fc5",
+      "5974575b-89a3-45f9-9f48-9c0310290e34"
+    ],
+    "cards": {
+      "choreo": "<span data-wg-notranslate><span class=\"ca-en\">Six weeks to learn and perform a choreography. You need basic Bachata and a partner. Book separately. Choreo runs at the same time as Level 3, so choose one of the two.</span><span class=\"ca-nl\">In zes weken leer je een choreografie die je ook uitvoert. Je hebt een basis bachata en een danspartner nodig. Schrijf apart in. Choreo valt samen met niveau 3, dus kies een van beide.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "ballet-voor-volwassenen-in-gent": {
+    "ids": [
+      "70fccf47-05f5-402f-904c-d7e555fef10b",
+      "db208396-caa3-459f-8f1e-4bc05b9576c6",
+      "fa795140-5a61-44b9-b3ef-bad7abe3b2b8"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "bhangra-danslessen-in-gent": {
+    "ids": [
+      "7638862a-28aa-4ca3-8807-d1129030c709"
+    ],
+    "cards": {
+      "starter": "<span data-wg-notranslate><span class=\"ca-en\">New to this style? Book the four-week Starter Series separately. No experience needed. You can continue in Level 2 afterwards.</span><span class=\"ca-nl\">Nieuw in deze stijl? Schrijf apart in voor de Starter Series van vier weken. Geen ervaring nodig. Daarna kan je doorstromen naar niveau 2.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "bollyfolk-danslessen-in-gent": {
+    "ids": [
+      "167323f1-b10b-4b43-80dd-e684ac43bb51",
+      "0f38f98c-577c-4267-a705-627345bbe611"
+    ],
+    "cards": {
+      "167323f1-b10b-4b43-80dd-e684ac43bb51": "<span data-wg-notranslate><span class=\"ca-en\">Tuesday is reserved for students who took Bollyfolk at Shoonya in autumn 2026. New to the group? Choose Wednesday Open.</span><span class=\"ca-nl\">Op dinsdag kan je alleen aansluiten als je in het najaar van 2026 Bollyfolk bij Shoonya volgde. Nieuw in de groep? Kies dan Open op woensdag.</span></span>",
+      "0f38f98c-577c-4267-a705-627345bbe611": "<span data-wg-notranslate><span class=\"ca-en\">New dancers are welcome on Wednesday. No experience needed.</span><span class=\"ca-nl\">Nieuwe dansers zijn welkom op woensdag. Je hebt geen ervaring nodig.</span></span>"
+    },
+    "trial": [
+      "New dancers can try Wednesday Open. Tuesday is for autumn 2026 Shoonya Bollyfolk students only.",
+      "Nieuwe dansers kunnen op woensdag Open proberen. Dinsdag is alleen voor wie in het najaar van 2026 Bollyfolk bij Shoonya volgde."
+    ]
+  },
+  "bollywood-danslessen-in-gent": {
+    "ids": [
+      "0ba8f9d8-7786-4f79-9def-c92e5945b3e5",
+      "d2cb695a-6972-4b1a-88da-d2fe942be59f"
+    ],
+    "cards": {
+      "d2cb695a-6972-4b1a-88da-d2fe942be59f": "<span data-wg-notranslate><span class=\"ca-en\"><b>By invitation only.</b> You need at least three years of dance experience or a solid foundation in Indian dance. <a href=\"https://www.shoonyadance.com/contact\">Send us a message</a> if you would like to join.</span><span class=\"ca-nl\"><b>Alleen op uitnodiging.</b> Je hebt minstens drie jaar danservaring of een stevige basis in Indiase dans nodig. Wil je aansluiten? <a href=\"https://www.shoonyadance.com/contact\">Stuur ons een bericht</a>.</span></span>"
+    },
+    "trial": [
+      "Level 2 requires dance experience. Level 3 is by invitation only.",
+      "Voor niveau 2 heb je danservaring nodig. Niveau 3 is alleen op uitnodiging."
+    ]
+  },
+  "burlesque-lessen-in-gent": {
+    "ids": [
+      "3ebbaa3f-0b15-4d05-93ef-3350b211f0d5",
+      "e5bec251-283b-458b-815c-d700368f2154",
+      "1429b858-b4ce-4b4e-b00f-8b67a05e6728",
+      "29e5cfb8-86b4-4c19-bf4a-f9a645672669"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "cissy-ball-danslessen-in-gent": {
+    "ids": [
+      "e3b2d105-e894-4806-87e9-3958d411a08c"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "competition-team-gent": {
+    "ids": [
+      "7fdb1461-ff1d-4219-b1e2-ff3abe9da479"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "contemporary-dance-technique-gent": {
+    "ids": [
+      "9dc76d78-bcd9-428a-b55a-642215c9dafa"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "contemporary-modern-gent": {
+    "ids": [
+      "0a26c6cc-1b8b-48d8-a525-9f0755230fdb"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "cuban-salsa-in-gent": {
+    "ids": [
+      "f23c433b-1b5f-41d1-b27a-58de6742a512",
+      "23028edc-888e-43e5-a5c5-834a7e1f7dc5",
+      "52b95bbc-a85b-402d-846d-9db52b477af9",
+      "00a3f1c1-9bec-4d64-bb73-72333032a69f"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "dance-for-life-gent": {
+    "ids": [
+      "31543e86-ab17-4b33-8ec6-d6c9fa98ed07"
+    ],
+    "cards": {
+      "31543e86-ab17-4b33-8ec6-d6c9fa98ed07": "<span data-wg-notranslate><span class=\"ca-en\">For ages 55+ and open to all adults aged 18 and over. No experience needed. Register with a dance partner.</span><span class=\"ca-nl\">Voor 55-plussers en toegankelijk voor iedereen vanaf 18 jaar. Geen ervaring nodig. Schrijf je samen met een danspartner in.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "flamenco-danslessen-in-gent": {
+    "ids": [
+      "c112929b-361a-4ea2-b729-f2bff75d64ec",
+      "28d5610d-2293-4469-b819-dbf25e5281b3",
+      "cd55bb6e-91b2-4f3d-914b-ec681eed9729"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "indian-dance-in-belgium": {
+    "ids": [
+      "96b6b316-ceff-4b8c-840d-d85ad8807779"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "kathak-danslessen-in-gent": {
+    "ids": [
+      "c8b08166-7b47-443a-ac00-c442c962110c"
+    ],
+    "cards": {
+      "starter": "<span data-wg-notranslate><span class=\"ca-en\">New to this style? Book the four-week Starter Series separately. No experience needed. You can continue in Level 2 afterwards.</span><span class=\"ca-nl\">Nieuw in deze stijl? Schrijf apart in voor de Starter Series van vier weken. Geen ervaring nodig. Daarna kan je doorstromen naar niveau 2.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "kizomba-danslessen-in-gent": {
+    "ids": [
+      "d9aa9edb-2fe1-4044-8d5e-29e16c7a568a",
+      "567b7d0d-015f-46f8-8b8a-12c032778957",
+      "1e9b68a4-12d5-4103-b3c1-bf967a872677"
+    ],
+    "cards": {
+      "d9aa9edb-2fe1-4044-8d5e-29e16c7a568a": "<span data-wg-notranslate><span class=\"ca-en\">The September group continues. New to the group? Join with a beginner bootcamp or about six months of Kizomba. Register with a partner.</span><span class=\"ca-nl\">De groep van september danst verder. Nieuw in de groep? Je kan aansluiten na een beginnersbootcamp of ongeveer zes maanden kizomba. Schrijf in met een partner.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "lindy-hop-danslessen-in-gent": {
+    "ids": [
+      "3885c137-12c4-46d6-a464-9983080387f0",
+      "0d63357f-1a80-412f-ad71-9dd31cf07652"
+    ],
+    "cards": {
+      "3885c137-12c4-46d6-a464-9983080387f0": "<span data-wg-notranslate><span class=\"ca-en\">This group continues from autumn. Join after a bootcamp or a few months of swing. The refresher on 5 February requires at least three months of Lindy Hop. You can register on your own.</span><span class=\"ca-nl\">Deze groep danst verder na het najaar. Je kan aansluiten na een bootcamp of enkele maanden swing. Voor de opfrisavond op 5 februari heb je minstens drie maanden lindyhop nodig. Je kan alleen inschrijven.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "oriental-flow-gent": {
+    "ids": [
+      "f6c15885-6850-4f63-bbd7-e04c86dd1d34"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "pilates-voor-dansers-gent": {
+    "ids": [
+      "fd645a78-b631-4531-b071-7bac8ac76a54"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "raqs-sharqi-danslessen-in-gent": {
+    "ids": [
+      "b0d945a2-438d-4371-b86f-1a5e35035a0e",
+      "2b2f33ff-bae6-47de-8920-0f1c5911d58a",
+      "f9e0fbc5-638c-4087-a555-2f9156660793"
+    ],
+    "cards": {
+      "b0d945a2-438d-4371-b86f-1a5e35035a0e": "<span data-wg-notranslate><span class=\"ca-en\">You need some dance experience in any style. No previous Raqs Sharqi training is required.</span><span class=\"ca-nl\">Je hebt wat danservaring nodig, in om het even welke stijl. Je hoeft nog geen Raqs Sharqi te hebben gevolgd.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "rueda-de-casino-danslessen-gent": {
+    "ids": [
+      "6a1d7c44-d858-4056-a34f-9254f00460e2",
+      "7a874e2f-b9f4-40ff-8959-093e6b889c09"
+    ],
+    "cards": {
+      "6a1d7c44-d858-4056-a34f-9254f00460e2": "<span data-wg-notranslate><span class=\"ca-en\">You can register together only if you both took Rueda at Shoonya in autumn 2026.</span><span class=\"ca-nl\">Jullie kunnen alleen samen inschrijven als jullie allebei in het najaar van 2026 Rueda bij Shoonya volgden.</span></span>",
+      "7a874e2f-b9f4-40ff-8959-093e6b889c09": "<span data-wg-notranslate><span class=\"ca-en\">You can register together only if you both took Rueda at Shoonya in autumn 2026. You should know the basic calls and partner changes.</span><span class=\"ca-nl\">Jullie kunnen alleen samen inschrijven als jullie allebei in het najaar van 2026 Rueda bij Shoonya volgden. Je kent de basiscommando’s en de partnerwissels.</span></span>"
+    },
+    "trial": [
+      "Both levels are reserved for couples who both took Rueda at Shoonya in autumn 2026.",
+      "Voor beide niveaus moeten jullie allebei in het najaar van 2026 Rueda bij Shoonya hebben gevolgd."
+    ]
+  },
+  "solo-jazz-danslessen-in-gent": {
+    "ids": [
+      "410fe73f-e9be-4184-b89d-bf7029d9b04d"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "tapdans-lessen-in-gent": {
+    "ids": [
+      "fec0d8d1-2dd1-44dd-94ab-e1e09f13ddb6",
+      "a1fa2a07-20df-43ce-af36-96191d665892",
+      "1e125650-c424-4c24-96b1-90048af13610",
+      "73a833e2-648e-4d82-9a00-eccbb0fd1d31",
+      "e92109bf-7130-48f7-bc6c-7a871aa7f3d7",
+      "e673f223-e6a6-404a-a491-20e844c2d7dd",
+      "21d8a920-9201-4da5-8d96-605fd4243555",
+      "360f2f2d-2e75-4734-bc3a-4d724a63e08d",
+      "7c8365ea-dd48-47df-ad69-2ee10f1edc81"
+    ],
+    "cards": {
+      "1e125650-c424-4c24-96b1-90048af13610": "<span data-wg-notranslate><span class=\"ca-en\">This group continues from September. You need the basic steps. New to tap? Choose Level 0.</span><span class=\"ca-nl\">Deze groep bouwt voort op de lessen van september. Je kent de basispassen. Nog nooit getapt? Kies niveau 0.</span></span>",
+      "e673f223-e6a6-404a-a491-20e844c2d7dd": "<span data-wg-notranslate><span class=\"ca-en\">Never tapped before? Start here. You can borrow tap shoes free during class throughout your first year.</span><span class=\"ca-nl\">Nog nooit getapt? Begin hier. Tijdens de lessen kan je het hele eerste jaar gratis tapschoenen lenen.</span></span>"
+    },
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  },
+  "yoga-lessen-in-gent": {
+    "ids": [
+      "cd7c3895-28da-45ac-a5ac-e89015ff6567",
+      "ec9f4985-484d-4b49-ab81-4a060c0b238d"
+    ],
+    "cards": {},
+    "trial": [
+      "Choose a class that matches your experience. Check the entry and partner requirements first.",
+      "Kies een les die bij je ervaring past. Kijk vooraf of je kan instappen en een danspartner nodig hebt."
+    ]
+  }
+};
+  if (path !== 'faq' && path !== 'try-a-class' && !Object.prototype.hasOwnProperty.call(classes,path)) return;
+  const trial = ['Try an open class that matches your experience. Check the level and partner requirements first. Both Rueda levels and Tuesday Bollyfolk are closed to new students. Bollywood Level 3 is by invitation only.',
+    'Probeer een open les die bij je ervaring past. Kijk vooraf welk niveau je nodig hebt en of je een partner moet meebrengen. Nieuwe cursisten kunnen niet instappen bij Rueda of Bollyfolk op dinsdag. Bollywood niveau 3 is alleen op uitnodiging.'];
+  const partner = ['You can come alone on Open Door Day. For weekly Cuban Salsa, Bachata, Argentine tango, Kizomba, Rueda and Dance for Life, register with a partner. You can register for Lindy Hop on your own.',
+    'Op de Opendeurdag kan je alleen komen. Voor de wekelijkse lessen Cuban Salsa, Bachata, Argentijnse tango, kizomba, Rueda en Dance for Life schrijf je samen met een partner in. Voor lindyhop kan je alleen inschrijven.'];
+  const passes = ['Spring 2027 passes cover 3 or 5 sessions of one style. The Yoga pass works on both Tuesday and Wednesday. Tuesday Pilates for Dancers and Tuesday Indian Dance Flow each have their own pass. Check availability and the expiry date before booking. Unused sessions expire on that date.',
+    'Met een lespas voor de lente van 2027 volg je 3 of 5 lessen van één stijl. De yogapas geldt op dinsdag én woensdag. Pilates for Dancers en Indian Dance Flow op dinsdag hebben elk een eigen pas. Controleer voor je boekt de beschikbaarheid en de vervaldatum. Ongebruikte beurten vervallen op die datum.'];
+  const visit = ['Choose a free taster from the Open Door programme. No booking needed. Arrive ten minutes early.',
+    'Kies een gratis proefles uit het programma van de Opendeurdag. Je hoeft niet te reserveren. Kom tien minuten voor de les.'];
+  const intro = {
+    'bollyfolk-danslessen-in-gent':['Wednesday Open welcomes beginners. Tuesday Level 2 is reserved for autumn 2026 Shoonya Bollyfolk students.', 'Op woensdag is Open er ook voor beginners. Niveau 2 op dinsdag is voorbehouden aan wie in het najaar van 2026 Bollyfolk bij Shoonya volgde.'],
+    'bhangra-danslessen-in-gent':['On Wednesdays you can join Level 2 with experience. Beginners can book the four-week Starter Series separately or try a seasonal intensive.', 'Op woensdag kan je met ervaring instappen in niveau 2. Beginners kunnen apart inschrijven voor de Starter Series van vier weken of een seizoensstage volgen.'],
+    'kathak-danslessen-in-gent':['Level 2 requires a foundation in Indian dance or one to two years in another style. Beginners can book the four-week Starter Series separately or try a summer or winter intensive. Ages 12+.', 'Voor niveau 2 heb je een basis in Indiase dans of één tot twee jaar ervaring in een andere stijl nodig. Beginners kunnen apart inschrijven voor de Starter Series van vier weken of een zomer- of winterstage volgen. Vanaf 12 jaar.'],
+    'rueda-de-casino-danslessen-gent':['In Rueda de Casino, couples dance Cuban Salsa in a circle. A caller names the moves and everyone changes partners together. Alex and Ioanna teach the calls, timing and partner changes. Both partners must have taken Rueda at Shoonya in autumn 2026 to join either spring group.', 'Bij Rueda de Casino dansen koppels Cubaanse salsa in een kring. Op het teken van de roeper voert iedereen tegelijk de figuren uit en wisselt van partner. Alex en Ioanna leren je de commando’s, timing en partnerwissels. Voor beide lentegroepen moeten jullie allebei in het najaar van 2026 Rueda bij Shoonya hebben gevolgd.']
+  };
+  function apply(){
+    const nl=/^nl/i.test(document.documentElement.lang);
+    const lang=nl?1:0;
+    const all=sel=>Array.from(document.querySelectorAll(sel));
+    function put(el, pair){
+      if (!el || !pair) return;
+      el.setAttribute('data-wg-notranslate','');
+      if(el.textContent!==pair[lang]) el.textContent=pair[lang];
+    }
+    if(path==='faq'){
+      const rows=n=>all('#dropdown-1d92b6faa57af2404282-'+n+' .accordion-item__description p');
+      const levels=rows(2);
+      put(levels[0],['Level 1 often starts from scratch. Tango requires six months of tango, Kizomba a beginner bootcamp or about six months of Kizomba, Lindy Hop a bootcamp or several months of swing, and Raqs Sharqi some dance experience. New to tap? Start at Level 0.', 'Niveau 1 begint vaak bij de basis. Voor tango heb je zes maanden tango nodig, voor kizomba een beginnersbootcamp of ongeveer zes maanden kizomba, voor lindyhop een bootcamp of enkele maanden swing en voor Raqs Sharqi wat danservaring. Begin met tapdans op niveau 0.']);
+      put(levels[1],['Level 2 usually requires experience. Tuesday Bollyfolk is only for autumn 2026 Shoonya Bollyfolk students. Beginners can join Wednesday Open. For either Rueda level, both partners must have taken Rueda at Shoonya in autumn 2026.', 'Voor niveau 2 heb je meestal ervaring nodig. Bollyfolk op dinsdag is alleen voor wie in het najaar van 2026 Bollyfolk bij Shoonya volgde. Beginners kunnen op woensdag bij Open terecht. Voor beide niveaus van Rueda moeten beide partners in het najaar van 2026 Rueda bij Shoonya hebben gevolgd.']);
+      put(levels[2],['Level 3 is intermediate, usually with two to four years of experience. Bollywood Level 3 is by invitation only. Bachata Choreo is booked separately and overlaps with Bachata Level 3. Choose one.', 'Niveau 3 is voor halfgevorderden, meestal met twee tot vier jaar ervaring. Bollywood niveau 3 is alleen op uitnodiging. Voor Bachata Choreo schrijf je apart in. De reeks valt samen met Bachata niveau 3, dus kies een van beide.']);
+      put(levels[5],['Open level welcomes mixed abilities. Check the age and partner requirements. Bhangra and Indian Semi-Classical each offer a separate four-week Starter Series for beginners.', 'Bij Open dansen verschillende niveaus samen. Controleer de leeftijdsvoorwaarden en of je een danspartner nodig hebt. Bhangra en Indian Semi-Classical bieden elk een aparte Starter Series van vier weken voor beginners.']);
+      put(rows(4)[0],[visit[0]+' During trial week (15–20 February), '+trial[0].replace('Try','try'),visit[1]+' Tijdens de proefweek van 15 tot 20 februari kan je gratis kennismaken. '+trial[1]]);
+      const pp=rows(8)[0];
+      if(pp){
+        const forum=pp.querySelector('a');
+        if(!pp.hasAttribute('data-sdc-partners')||pp.dataset.sdcPartners!==String(lang)){
+          put(pp,[partner[0]+' Both partners need a Shoonya ID. Looking for a partner? ',partner[1]+' Jullie hebben allebei een Shoonya ID nodig. Zoek je een partner? ']);
+          if(forum) pp.appendChild(forum);
+          pp.dataset.sdcPartners=String(lang);
+        }
+      }
+      put(rows(13)[0],passes);
+      all('script[type="application/ld+json"]').forEach(el=>{
+        try{
+          const data=JSON.parse(el.textContent);
+          if(data['@type']!=='FAQPage')return;
+          const map={'What are the various class levels?':2,'Can I try out a class before deciding to enrol?':4,"Can I enrol in partnered classes if I don't have a dance partner?":8,'Can I use a session pass for different classes?':13};
+          for(const q of data.mainEntity){
+            const n=map[q.name];if(n&&rows(n).length)q.acceptedAnswer.text=rows(n).map(x=>x.textContent.trim()).join(' ');
+          }
+          el.textContent=JSON.stringify(data);
+        }catch(e){}
+      });
+    } else if(path==='try-a-class'){
+      const cards=all('.tac-way-card__p'), know=all('.tac-know-card p'), answers=all('.tac-faq-a');
+      put(cards[0],visit);put(cards[1],trial);
+      put(know[0],['No booking or Shoonya ID needed for open trial classes. Check the class requirements and arrive ten minutes early.', 'Voor open proeflessen hoef je niet te reserveren en heb je geen Shoonya ID nodig. Bekijk de voorwaarden en kom tien minuten voor de les.']);
+      put(know[2],partner);put(answers[1],partner);
+      put(answers[0],['No booking needed for open tasters. Check the programme and class requirements before coming. You need a Shoonya ID for semester registration.', 'Voor open proeflessen hoef je niet te reserveren. Bekijk vooraf het programma en de lesvoorwaarden. Om voor het semester in te schrijven heb je een Shoonya ID nodig.']);
+      const later=['During the first three weeks you can register if you meet the class requirements and there is space. ', 'Tijdens de eerste drie weken kan je inschrijven als je aan de voorwaarden voldoet en er plaats is. '];
+      put(answers[2],later);put(answers[3],[later[0]+passes[0],later[1]+passes[1]]);
+      put(document.querySelector('.tac-cta-h2 em'),['28 styles and programmes','28 stijlen en programma’s']);
+    } else {
+      const data=classes[path], main=document.querySelector('#sdcblk[data-style="'+path+'"] .sdc-p-next');
+      if(!main||!data.ids.some(id=>main.querySelector('[data-course="'+id+'"]')))return;
+      if(intro[path]){
+        const group=document.querySelector('main [data-entry-intro]') || all('main .sqs-html-content').find(d=>d.textContent.length>180 && d.querySelector('p') && /Bollyfolk|Rueda|Bhangra|[Kk]athak|[Ss]emi-[Cc]lassi/.test(d.textContent));
+        if(group) {
+          group.setAttribute('data-entry-intro','');
+          const target=path.startsWith('bollyfolk')?group.querySelector('p em'):group.querySelector('p:last-child');
+          if(target)put(target,intro[path]);
+        }
+      }
+      for(const [id,html] of Object.entries(data.cards)){
+        const card=id==='starter'?main.querySelector('[data-ics*="Starter Series|"]'):id==='choreo'?main.querySelector('[data-ics^="Bachata Choreo|"]'):main.querySelector('[data-course="'+id+'"]');if(!card)continue;
+        let desc=card.querySelector('.ca-who');
+        if(!desc){desc=document.createElement('p');desc.className='ca-who';card.insertBefore(desc,card.querySelector('.ca-price'));}
+        if(!desc.hasAttribute('data-sdc-entry')){
+          desc.setAttribute('data-sdc-entry','');desc.setAttribute('data-wg-notranslate','');desc.innerHTML=html;
+        }
+      }
+      if(path.startsWith('rueda') || path.startsWith('bollyfolk')){
+        const closed=main.querySelector(path.startsWith('rueda')?'.ca-row':'.ca-row[data-day="Tue"]');
+        if(closed)closed.querySelectorAll('em').forEach(el=>{if(el.textContent.includes('gratis proefweek'))el.remove();});
+      }
+      const free=main.querySelector('.ca-free');
+      if(free){
+        if(path.startsWith('rueda')){
+          if(!free.hasAttribute('data-sdc-entry')){free.replaceChildren(document.createElement('p'));free.setAttribute('data-sdc-entry','');}
+          put(free.querySelector('p'),data.trial);
+        }else put(free.querySelector('.ca-free-card:last-child p:last-child'),data.trial);
+      }
+    }
+  }
+  function start(){
+    apply();
+    new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
