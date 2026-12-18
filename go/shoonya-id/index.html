@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://links.shoonyadance.com/go/shoonya-id">
 
 <!-- 1 · meta-refresh: works in normal browsers -->
-<meta http-equiv="refresh" content="0;url=https://portal.shoonyadance.com/register/shoonya-id">
+<noscript><meta http-equiv="refresh" content="0;url=https://portal.shoonyadance.com/register/shoonya-id"></noscript>
 
 <!-- Social preview: this URL is meant to be shared and printed, so it must not render as "Redirecting…" -->
 <meta property="og:type" content="website">
@@ -42,7 +42,11 @@
 <script>
   /* 2 · JS redirect: fires in in-app browsers (Instagram, Facebook) that throttle meta-refresh.
      replace() so the shim never lands in history and Back doesn't bounce the user in a loop. */
-  window.location.replace("https://portal.shoonyadance.com/register/shoonya-id");
+  var dest = new URL("https://portal.shoonyadance.com/register/shoonya-id");
+  var lang = new URLSearchParams(location.search).get("lang");
+  if (lang === "nl" || lang === "en") dest.searchParams.set("lang", lang);
+  document.querySelector(".btn").href = dest.href;
+  window.location.replace(dest.href);
 </script>
 </body>
 </html>
