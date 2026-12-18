@@ -108,7 +108,7 @@
   .route{display:flex;flex-direction:column;gap:5px;padding:15px 16px;border:1px solid var(--hairline);background:var(--card);text-decoration:none;transition:border-color var(--t-base) var(--ease),transform var(--t-base) var(--ease)}
   .route:hover{border-color:var(--vibrant);transform:translateY(-1px)}
   .route--primary{border-color:var(--vibrant);background:var(--vibrant-soft)}
-  .route__eyebrow{font-family:var(--inter);font-size:9.5px;font-weight:500;letter-spacing:.20em;text-transform:uppercase;color:var(--vibrant)}
+  .route__eyebrow{font-family:var(--inter);font-size:12px;font-weight:500;letter-spacing:.10em;text-transform:uppercase;color:#6B3FA0}
   .route__title{font-family:var(--pf);font-size:17px;line-height:1.2;color:var(--ink)}
   .route__meta{font-family:var(--inter);font-size:11px;letter-spacing:.04em;color:var(--charcoal)}
 
@@ -470,7 +470,7 @@ const EVENTS = [
      OUTSIDE every *-AUTO:START/END block on purpose; do not move it inside one. */
   {
     id:'morning-early-classes', audience:'shoonya',
-    title:'Yoga · Pilates · Ballet',
+    title:'Yoga · Pilates',
     // NB: the compact (non-pinned) card layout DROPS `subtitle` — verified by render
     // 2026-08-23. Anything that must be seen goes in title / eyebrow / dateLabel.
     // 26 Oct 2026: class-pass push (projects/shoonya/morning-classes) — times from
@@ -479,10 +479,10 @@ const EVENTS = [
     eyebrow:'Class passes \u00b7 from \u20ac40.50',
     date:'2026-09-15', endDate:'2027-01-27', price:'from €40.50',
     subtitle:'Class passes \u2014 no semester commitment.',
-    dateLabel:'Ballet Thu 10:00 \u00b7 Pilates Tue 17:20 \u00b7 Yoga Tue 19:35 & Wed 17:20',
+    dateLabel:'Pilates Tue 17:20 \u00b7 Yoga Tue 19:35 & Wed 17:20',
     location:'',
     image:'images/morning-early-classes.jpg',
-    url:'https://portal.shoonyadance.com/register/workshop',
+    url:'https://portal.shoonyadance.com/register/passes?lang=en',
     cta:'Choose your pass',
   },
   {

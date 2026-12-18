@@ -234,7 +234,8 @@
 }
 /* DARK vibrants (purple/cobalt) need WHITE text on solid badges.
    --dm-only excluded so its dark text stays visible on warm paper.   */
-[data-brand="shoonya"] .status-badge:not(.status-badge--dm-only),
+[data-brand="shoonya"] .status-badge { font-size: 12px; letter-spacing: .06em; }
+[data-brand="shoonya"] .status-badge:not(.status-badge--dm-only) { color: #000000; }
 [data-brand="gidf"]    .status-badge:not(.status-badge--dm-only),
 [data-brand="swapnil"] .status-badge:not(.status-badge--dm-only) { color: var(--void-white); }
 [data-brand="shoonya"] .status-badge:not(.status-badge--dm-only) .dm-suffix,
