@@ -34,6 +34,42 @@
   var pushSel = me.getAttribute('data-push');
   if (!brand) return;
 
+  // Translate only the standard Squarespace notice. Leave consent state,
+  // the controls themselves, and custom notices under Squarespace's control.
+  if (brand === 'shoonya' && /^(www[.])?shoonyadance[.]com$/.test(location.hostname)) {
+    // Only the home FAQ uses this purple code block, in both languages.
+    var faq = document.createElement('style');
+    faq.textContent = '[data-section-id="6a9926d9e7108267af39e984"] pre code{color:#000000!important}';
+    document.head.appendChild(faq);
+    var cookieLabels = [
+      ['.disclaimer-text','By using this website, you agree to our use of cookies. We use cookies to provide you with a great experience and to help our website run effectively.','Door deze website te gebruiken, gaat u akkoord met ons gebruik van cookies. We gebruiken cookies om u een optimale ervaring te bieden en ervoor te zorgen dat onze website goed functioneert.'],
+      ['.accept span','Accept','Accepteren'], ['.decline span','Decline','Weigeren','Afname']
+    ];
+    function syncNotice() {
+      var panel = document.querySelector('.gdpr-cookie-banner');
+      if (!panel) return;
+      var nl = /^nl/i.test(document.documentElement.lang);
+      cookieLabels.forEach(function (row) {
+        var n = panel.querySelector(row[0]);
+        if (!n || n.children.length || row.indexOf(n.textContent.trim()) < 1) return;
+        var text = row[nl ? 2 : 1];
+        if (n.textContent !== text) n.textContent = text;
+      });
+    }
+    function noticeReady() {
+      syncNotice();
+      var wait = new MutationObserver(function () {
+        syncNotice();
+        if (document.querySelector('.gdpr-cookie-banner .decline span')) wait.disconnect();
+      });
+      wait.observe(document.body,{childList:true,subtree:true});
+      setTimeout(function(){wait.disconnect();syncNotice();},10000);
+      new MutationObserver(syncNotice).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    }
+    if (document.body) noticeReady();
+    else document.addEventListener('DOMContentLoaded',noticeReady,{once:true});
+  }
+
   // Each site's own look: Shoonya mirrors the native Squarespace bar it
   // replaces; ABC sits on its marigold; Swapnil on black (D-125).
   var LOOK = {
@@ -73,6 +109,9 @@
   function textFor(msg) { return inLang(msg.text); }
 
   function paint(msg) {
+    if (brand === 'shoonya' && /^\/register\/?$/.test(location.pathname) &&
+        /^weekly-registration-/.test(msg.id || '') &&
+        new URL(inLang(msg.link), location.href).pathname.replace(/\/$/, '') === '/register') return;
     var css = document.createElement('style');
     css.textContent =
       '.announce-bar{position:relative;z-index:2;display:block;background:' + look.bg + ';color:' + look.fg + ';' +
@@ -84,6 +123,10 @@
       'border:0;background:none;color:inherit;font:inherit;font-size:20px;line-height:1;cursor:pointer;opacity:.8}' +
       '.announce-bar button:hover{opacity:1}' +
       '@media (max-width:600px){.announce-bar{font-size:15px;padding:12px 44px}}';
+    if (brand === 'shoonya') css.textContent +=
+      '.announce-bar{height:auto!important;max-height:none!important;min-height:44px;box-sizing:border-box;overflow-wrap:anywhere}' +
+      '.announce-bar a{display:inline-block;white-space:normal!important;line-height:1.35}' +
+      '.announce-bar button{width:44px;height:44px;right:0}';
     document.head.appendChild(css);
 
     var bar = document.createElement('div');
@@ -124,14 +167,22 @@
         if (overlap > 0) header.style.top = ((parseFloat(cs.top) || 0) + overlap) + 'px';
       }
     }
+    var observer;
     if (header) {
       place();
+      if (window.ResizeObserver) {
+        observer = new ResizeObserver(place);
+        observer.observe(bar);
+      }
       window.addEventListener('scroll', place, { passive: true });
       window.addEventListener('resize', place);
     }
 
     close.addEventListener('click', function () {
       try { sessionStorage.setItem(DISMISS_KEY, brand + ':' + msg.id); } catch (e) {}
+      if (observer) observer.disconnect();
+      window.removeEventListener('scroll', place);
+      window.removeEventListener('resize', place);
       bar.remove();
       place();
     });
