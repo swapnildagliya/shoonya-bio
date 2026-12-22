@@ -106,6 +106,9 @@
   @media (max-width:400px){.routes{grid-template-columns:1fr}}
   .routes__lbl{font-family:var(--inter);font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--charcoal);margin-bottom:12px}
   .route{display:flex;flex-direction:column;gap:5px;padding:15px 16px;border:1px solid var(--hairline);background:var(--card);text-decoration:none;transition:border-color var(--t-base) var(--ease),transform var(--t-base) var(--ease)}
+  #shows-mail{display:grid;gap:4px;text-align:center;padding:14px 10px;border:1px solid var(--vibrant);background:var(--vibrant-soft);border-radius:14px;text-decoration:none;color:var(--ink);font:500 14px/1.4 var(--inter);margin:0 0 18px}
+  #shows-label{font-size:17px}
+  #shows-mail:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
   .route:hover{border-color:var(--vibrant);transform:translateY(-1px)}
   .route--primary{border-color:var(--vibrant);background:var(--vibrant-soft)}
   .route__eyebrow{font-family:var(--inter);font-size:12px;font-weight:500;letter-spacing:.10em;text-transform:uppercase;color:#6B3FA0}
@@ -223,6 +226,7 @@
   </header>
 
   <div class="rule" aria-hidden="true"></div>
+  <a id="shows-mail" href="https://www.shoonyadance.com/voorstellingen-nieuws?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=show_news&amp;utm_content=bio"><strong id="shows-label">Performance newsletter</strong><span id="shows-action">Get show dates and ticket links →</span></a>
   <section id="pinned-slot" aria-label="Featured event"></section>
   <section id="routes-slot" aria-label="Register, schedule, open house and trial week"></section>
   <div class="rule" aria-hidden="true"></div>
@@ -1425,6 +1429,8 @@ const EVENTS = [
     document.documentElement.lang = LANG;
     const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
     set('eyebrow-label', tr().eyebrow);
+    set('shows-label', LANG === 'nl' ? 'Nieuwsbrief voorstellingen' : 'Performance newsletter');
+    set('shows-action', LANG === 'nl' ? 'Ontvang speeldata en ticketlinks →' : 'Get show dates and ticket links →');
     set('share-title', tr().shareTitle);
     set('share-copy', tr().copyLink);
     set('share-download', tr().downloadQr);
