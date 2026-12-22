@@ -138,27 +138,6 @@
       "cta": "Free · just show up"
     },
     {
-      "id": "social-feb",
-      "title": "Kizomba Social Night",
-      "start_time": "2027-02-05T00:00:00+01:00",
-      "end_time": "2027-02-05T23:59:59+01:00",
-      "start_known": false,
-      "end_known": false,
-      "multi_day": false,
-      "description": "Hosted by Sonja KikiZomba. Programme, DJs and tickets coming soon.",
-      "date_label": "Programme to be announced",
-      "image": "https://links.shoonyadance.com/images/kizomba-social.jpg",
-      "images": [
-        "https://links.shoonyadance.com/images/kizomba-social.jpg",
-        "https://links.shoonyadance.com/images/kizomba-treat.jpg",
-        "https://links.shoonyadance.com/images/kizomba-egypt.jpg",
-        "https://links.shoonyadance.com/images/kizomba-sawa-floor.jpg",
-        "https://links.shoonyadance.com/images/kizomba-roma-bw.jpg"
-      ],
-      "url": "https://www.shoonyadance.com/calendar/kizomba-social-night-february-2027",
-      "cta": "Save the date"
-    },
-    {
       "id": "lindy-hop-bootcamp-feb-2027",
       "title": "Lindy Hop Bootcamp",
       "start_time": "2027-02-05T18:30:00+01:00",
@@ -172,6 +151,28 @@
       "url": "https://workshops.shoonyadance.com/lindy-hop-bootcamp/",
       "price": "€40",
       "cta": "Reserve a spot"
+    },
+    {
+      "id": "social-feb",
+      "title": "Kizomba Social Night",
+      "start_time": "2027-02-05T19:30:00+01:00",
+      "end_time": "2027-02-05T23:59:59+01:00",
+      "start_known": true,
+      "end_known": false,
+      "multi_day": false,
+      "description": "Kizomba with Sonja KikiZomba, then DJs Boevi & Sosso. Dress code: Carnival.",
+      "date_label": "Kizomba workshop + DJ Boevi & Sosso",
+      "image": "https://links.shoonyadance.com/images/kizomba-social.jpg",
+      "images": [
+        "https://links.shoonyadance.com/images/kizomba-social.jpg",
+        "https://links.shoonyadance.com/images/kizomba-treat.jpg",
+        "https://links.shoonyadance.com/images/kizomba-egypt.jpg",
+        "https://links.shoonyadance.com/images/kizomba-sawa-floor.jpg",
+        "https://links.shoonyadance.com/images/kizomba-roma-bw.jpg"
+      ],
+      "url": "https://www.shoonyadance.com/calendar/kizomba-social-night-february-2027",
+      "price": "from €7",
+      "cta": "Buy a ticket"
     },
     {
       "id": "argentine-tango-milonga-feb-2027",
