@@ -189,6 +189,21 @@
       "cta": "Tickets"
     },
     {
+      "id": "kizomba-beginners-spring",
+      "title": "Kizomba for Absolute Beginners",
+      "start_time": "2027-02-17T18:00:00+01:00",
+      "end_time": "2027-02-17T19:00:00+01:00",
+      "start_known": true,
+      "end_known": true,
+      "multi_day": false,
+      "description": "6-week mini-series with Sonja KikiZomba. No partner needed.",
+      "date_label": "Six Wednesdays, 17 Feb – 24 Mar · with Sonja KikiZomba",
+      "image": "https://links.shoonyadance.com/images/kizomba-beginners-sonja.jpg",
+      "url": "https://www.shoonyadance.com/calendar/kizomba-absolute-beginners-miniseries-feb-2027",
+      "price": "€77",
+      "cta": "Book the series"
+    },
+    {
       "id": "bachata-solo-spring",
       "title": "Bachata Solo Style",
       "start_time": "2027-02-18T00:00:00+01:00",
