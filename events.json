@@ -123,6 +123,21 @@
       "cta": "Reserve a spot"
     },
     {
+      "id": "frankenstein-extra-show-2027",
+      "title": "Frankenstein · extra show",
+      "start_time": "2027-01-30T17:00:00+01:00",
+      "end_time": "2027-01-30T18:00:00+01:00",
+      "start_known": true,
+      "end_known": true,
+      "multi_day": false,
+      "description": "Glen Lambrecht Ballet, danced by Tono Ferriol and Glen Lambrecht.",
+      "date_label": "Sat 30 Jan · 17:00 · €24",
+      "location": "Shoonya Theatre, Gent",
+      "image": "https://links.shoonyadance.com/images/frankenstein-extra-show.jpg",
+      "url": "https://tickets.shoonyadance.com/register/performance/31b4caa6-6213-43de-8282-da3a00aa02d7",
+      "cta": "Tickets"
+    },
+    {
       "id": "opendeurdag-jan",
       "title": "Opendeurdag",
       "start_time": "2027-01-31T10:00:00+01:00",
