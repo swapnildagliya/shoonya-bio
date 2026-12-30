@@ -23,9 +23,9 @@
   /* v1.0 brand vibrants */
   --vibrant-purple:  #B564F7;   /* Shoonya Dance Centre (anchor)        */
   --vibrant-yellow:  #FBC70F;   /* ABC a Bollywood Company              */
-  --vibrant-saffron: #E85D1F;   /* GIDF workshops · category dot — NOT @swapkebolly (D-081) */
+  --vibrant-saffron: #E85D1F;   /* GIDF workshops · category dot — NOT @swapnil.dance (D-081) */
   --sw-cobalt:       #2154D8;   /* fallback for pre-oklch browsers       */
-  --sw-cobalt:       oklch(0.50 0.21 264); /* @swapkebolly Live/Hello act (D-096) */
+  --sw-cobalt:       oklch(0.50 0.21 264); /* @swapnil.dance Live/Hello act (D-096) */
   --vibrant-pink:    #EEAACF;   /* social / GIDF opening-party tint     */
 
   --brand-shoonya:   var(--vibrant-purple);
